@@ -48,7 +48,7 @@ We may from time to time promote other apps of the company within our apps. We u
 Content collections 
 We are collect many photo of many author.
 
-Author: Lena London
+Author: Lena London, Lesya Adamchuk
 Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 License. 
 https://creativecommons.org/licenses/by-nc/4.0/
 

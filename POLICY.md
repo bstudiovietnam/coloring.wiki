@@ -45,4 +45,12 @@ Our FREE apps which have all question for free may have ads.
 
 We may from time to time promote other apps of the company within our apps. We use admob ads,
 
+Content collections :
+We are collect many photof
+Author: Lena LondonPermission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 License. 
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Original image credit: Halloween coloring book by Peaksel. https://commons.wikimedia.org/wiki/File:Halloween_Coloring_Pages_PDF.pdf
+ Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author. https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com

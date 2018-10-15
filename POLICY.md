@@ -55,4 +55,9 @@ https://creativecommons.org/licenses/by-nc/4.0/
 Original image credit: Halloween coloring book by Peaksel. https://commons.wikimedia.org/wiki/File:Halloween_Coloring_Pages_PDF.pdf
  Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author. https://creativecommons.org/licenses/by-sa/4.0/deed.en
 
+Author: Artsashina
+https://www.flickr.com/photos/appyyy/4311331263/,
+https://www.flickr.com/photos/appyyy/4311331263/
+Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License  https://creativecommons.org/licenses/by-sa/4.0/. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com

@@ -62,17 +62,29 @@ https://www.flickr.com/photos/appyyy/4311331263/
 Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License  https://creativecommons.org/licenses/by-sa/4.0/. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
 
 Categories: Christmas MandalasPermission:  Images © Graphics Factory.com
+
 Categories: Christmas MandalasAuthor: AnastasiiaPermission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
+
 Categories: Christmas Mandalas, WinterTags: Advanced ChristmasAuthor: Lena LondonPermission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
+
 Categories: Christmas MandalasTags: Advanced ChristmasAuthor: Lena LondonPermission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 License.
+
 Categories: Christmas Mandalas, Animal mandalasTags: Advanced ChristmasOriginal image credit: Mandalas Collection by Dora Alis
+
 Categories: Santa ClausTags: Christmas MasksAuthor: Lena LondonPermission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 License.
+
 Categories: Santa ClausTags: Vintage ChristmasPermission:  Public domain
+
 Categories: Jingle BellsTags: HollyPermission:  Public domain
+
 Categories: Jingle BellsKeywords: Christmas, Christmas bells, Holly leaf, Jingle bellPermission:  Images © Clipart.com. For personal use only.
+
 Categories: Jingle BellsTags: HollyColoring books: Cute ChristmasOriginal image credit: Christmas Coloring Book by Peaksel Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author.
+
 Categories: Jingle BellsTags: HollyColoring books: Cute ChristmasOriginal image credit: Christmas Coloring Book by Peaksel Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author.
+
 Categories: Christmas DecorationTags: Christmas OrnamentsPermission:  Public domain
+
 Categories: Christmas StockingsColoring books: Cute ChristmasOriginal image credit: Christmas Coloring Book by Peaksel Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author.
 
 Question Have any question, you can contact us: hoan.muniver@gmail.com

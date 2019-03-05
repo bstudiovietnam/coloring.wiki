@@ -87,4 +87,26 @@ Categories: Christmas DecorationTags: Christmas OrnamentsPermission:  Public dom
 
 Categories: Christmas StockingsColoring books: Cute ChristmasOriginal image credit: Christmas Coloring Book by Peaksel Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author.
 
+Mandala Coloring 👍 
+
+Categories: Animal mandalasColoring books:
+ Animal MandalasAuthor: Lesya Adamchuk
+Original image credit: Illustrations by Sergey Artushenko 
+Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
+
+Categories: Floral mandalas
+Original image credit: Mandala coloring pages by Michelle Grewe 
+Permission:  Public domain
+
+Categories: Floral mandalas
+Original image credit: Coloring Pages by Gift.com 
+Permission:  This artwork is displayed with permission of the author.
+
+Categories: Star mandalas, Simple mandalas
+Original image credit: Mandalas Collection by Dora Alis
+
+Categories: Simple mandalas
+
+Permission:  Public domain
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com

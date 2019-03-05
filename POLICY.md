@@ -109,4 +109,8 @@ Categories: Simple mandalas
 
 Permission:  Public domain
 
+Categories: Easter Mandalas, EasterColoring books: Holiday Mandalas
+Author: Lesya Adamchuk
+Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 License.
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com

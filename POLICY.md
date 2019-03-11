@@ -118,4 +118,7 @@ Author: Lesya Adamchuk
 Original image credit: Illustrations by Sergey Artushenko  http://artalbum.org.ua/ru/category/clipart?tag=%20%D0%90%D1%80%D1%82%D1%8E%D1%88%D0%B5%D0%BD%D0%BA%D0%BE
 Permission:  Some rights reserved. This work is licensed under a Creative Commons Attribution-Share Alike 4.0 License. You are free to share or adapt it for any purpose, even commercially under the following terms: you must give a link to this page and indicate the author's name and the license.
 
+Categories: Animal mandalas, Advanced mandalas
+Original image credit: mimabahor
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com

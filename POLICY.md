@@ -121,4 +121,13 @@ Permission:  Some rights reserved. This work is licensed under a Creative Common
 Categories: Animal mandalas, Advanced mandalas
 Original image credit: mimabahor
 
+Categories: Zentangle
+Coloring books: Zentangle Cats
+Original image credit: Cat Coloring Pages For Adults by Peaksel
+https://commons.wikimedia.org/wiki/File:Cat_Coloring_Pages_For_Adults_-_Printable_Coloring_Book.pdf
+Coloring books: Zentangle Horses
+Original image credit: Horses Coloring Pages by Peaksel
+https://commons.wikimedia.org/wiki/File:Horse_Coloring_Pages_-_Printable_Coloring_Book_for_Adults.pdf
+ Permission:  Some rights reserved. This artwork was released under a Creative Commons Attribution-Share Alike 4.0 International license by its author.
+
 Question Have any question, you can contact us: hoan.muniver@gmail.com
